@@ -1,0 +1,9 @@
+이 폴더의 사진은 직접 찍은 것이 아니라 인터넷에 공개된 데이터셋을 받은 것이다.
+보고서와 발표에 아래 출처를 반드시 밝혀야 한다.
+
+prathmeshnikam821/pothole-detection-dataset-roboflow (https://www.kaggle.com/datasets/prathmeshnikam821/pothole-detection-dataset-roboflow)
+  라이선스: ODbL v1.0
+  원 출처 : Atikur Rahman Chitholian 학부 논문 (github.com/chitholian/Potholes-Detection)
+
+설명: 웹에서 모은 사진 665장(크기 제각각), 상자 라벨. 물이 고인 포트홀 포함.
+받은 장수: 665

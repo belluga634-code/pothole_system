@@ -1,0 +1,9 @@
+이 폴더의 사진은 직접 찍은 것이 아니라 인터넷에 공개된 데이터셋을 받은 것이다.
+보고서와 발표에 아래 출처를 반드시 밝혀야 한다.
+
+rawatshubham09/pothole-dataset (https://www.kaggle.com/datasets/rawatshubham09/pothole-dataset)
+  라이선스: CC BY 4.0
+  원 출처 : Roboflow Universe · brain-tumor-images-rzocf/pothole-detection-471eg
+
+설명: 웹에서 모은 사진 970장(640x640), 상자 라벨. 근접 · 원경 · 차량이 섞여 있고 물이 고인 포트홀도 여럿이다. 출처가 달라 교차 검증에 좋다.
+받은 장수: 970

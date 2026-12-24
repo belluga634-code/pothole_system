@@ -1,0 +1,10 @@
+# 꼭 필요한 것
+numpy>=1.24
+
+# 영상 읽기 / 쓰기 (둘 중 하나만 있어도 된다. 둘 다 없으면 영상을 못 연다)
+opencv-python-headless>=4.8
+imageio-ffmpeg>=0.4.9
+
+# notebooks/통학로_포트홀.ipynb 를 쓸 때만 필요하다 (Colab에는 이미 있다)
+# matplotlib>=3.7
+# pandas>=2.0

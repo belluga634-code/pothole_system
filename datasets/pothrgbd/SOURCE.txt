@@ -1,0 +1,9 @@
+이 폴더의 사진은 직접 찍은 것이 아니라 인터넷에 공개된 데이터셋을 받은 것이다.
+보고서와 발표에 아래 출처를 반드시 밝혀야 한다.
+
+mahyeks/pothrgbd-rgb-and-depth-images-of-potholes (https://www.kaggle.com/datasets/mahyeks/pothrgbd-rgb-and-depth-images-of-potholes)
+  라이선스: MIT
+  원 출처 : PothRGBD (Intel RealSense D415 로 촬영, Roboflow 로 라벨링)
+
+설명: 640x480 근접 사진 1,000장 + 같은 자리의 깊이(.npy). 포트홀이 다각형으로 표시되어 있다. 근접 촬영이라 보행 시점과 가장 비슷하고, 깊이 자료로 6-4(겉보기 깊이)도 검증할 수 있다.
+받은 장수: 1000

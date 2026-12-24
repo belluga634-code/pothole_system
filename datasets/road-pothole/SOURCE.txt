@@ -1,0 +1,9 @@
+이 폴더의 사진은 직접 찍은 것이 아니라 인터넷에 공개된 데이터셋을 받은 것이다.
+보고서와 발표에 아래 출처를 반드시 밝혀야 한다.
+
+hf-vision/road-pothole-segmentation (https://huggingface.co/datasets/hf-vision/road-pothole-segmentation)
+  라이선스: CC BY 4.0
+  원 출처 : Roboflow Universe · imacs-pothole-detection-wo8mu/pothole-detection-irkz9 (Pothole Detection, Dataset_90)
+
+설명: 사람이 서서 찍은 근접 노면 사진 79장. 포트홀이 픽셀 단위 마스크로 표시되어 있고, 그림자 · 균열 · 맨홀 뚜껑 · 페인트 선도 함께 찍혀 있어 5-6이 가려야 할 착각이 그대로 들어 있다.
+받은 장수: 79
